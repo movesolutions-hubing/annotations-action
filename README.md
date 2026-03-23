@@ -66,7 +66,7 @@ You can learn more about `GITHUB_TOKEN` permissions at: https://docs.github.com/
 
 ```yml
 - name: Annotate
-  uses: yuzutech/annotations-action@v0.4.0
+  uses: movesolutions-hubing/annotations-action@v0.4.0
   with:
     repo-token: "${{ secrets.GITHUB_TOKEN }}"
     title: 'lint'
